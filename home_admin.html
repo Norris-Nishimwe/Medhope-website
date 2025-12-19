@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedHope Admin Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eaf4ff;
+            color: #1e3a5f;
+        }
+
+        .header {
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-group {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-img {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .logo-text a {
+            text-decoration: none;
+            font-size: 22px;
+            font-weight: bold;
+            color: #1e40af;
+        }
+
+        .dashboard {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .dashboard h1 {
+            font-size: 32px;
+            color: #1e3a8a;
+            margin-bottom: 30px;
+        }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .dash-btn {
+            display: block;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 6px 16px rgba(37,99,235,0.35);
+        }
+
+        .dash-btn:hover {
+            background: #1e40af;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(30,64,175,0.45);
+        }
+
+        .footer {
+            background: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 60px;
+            color: #1e3a5f;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+            font-weight: 500;
+        }
+
+        @media(max-width: 600px) {
+            .button-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <div class="logo-group">
+            <img src="logo.png" class="logo-img" alt="MedHope Logo">
+            <span class="logo-text">
+                <a href="home_admin.html">MedHope Admin</a>
+            </span>
+        </div>
+
+        <nav>
+            <a href="logout.php" style="background:#ff4d4d; color:white; padding:10px 18px; text-decoration:none; border-radius:8px; font-weight:600;">Logout</a>
+
+        </nav>
+    </div>
+</header>
+
+<section class="dashboard">
+    <div class="container">
+        <h1>Welcome, Admin</h1>
+
+        <div class="button-grid">
+
+            <!-- Register Doctor -->
+            <a href="doctor.html" class="dash-btn">Register Doctor</a>
+
+            <!-- See Available Appointments -->
+            <a href="fetch_app.php" class="dash-btn">See Appointments</a>
+
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    © 2025 MedHope — Admin Panel
+</footer>
+
+</body>
+</html>

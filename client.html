@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lange="eng">
+    <head>
+        <title>Client Page</title>
+    </head>
+    <body>
+        <marquee>Welcome to Medhope</marquee>
+        <!-- <form action="patients.php" method="POST">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Username" required><br><br>
+            <label for="password">password:</label><br>
+            <input type="password" id="password" name="password" placeholder="Password" required><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="enter your email" required><br><br>
+            <label for="gender">Gender:</label><br>
+            <input type="text" id="gender" name="gender" placeholder="male or female" required><br><br>
+            <input type="submit" value="Register">
+        </form> -->
+    <form action="patients.php" method="POST">
+
+        <label for="First_name">First Name:</label><br>
+        <input type="text" name="first_name" required><br><br>
+
+        <label for="last_name">Last Name:</label><br>
+        <input type="text" name="last_name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label for="phone_number">Phone Number:</label><br>
+        <input type="text" name="phone_number" required><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="date_of_birth" required><br><br>
+
+        <label for="gender">Gender:</label><br>
+        <select name="gender" id="gender" required>
+            <option value="">-- Select --</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <label for="confirm_password">Confirm Password:</label><br>
+        <input type="password" name="confirm_password" required><br><br>
+
+        <button type="submit">Register</button><br>
+        Already have an account? <a href="login.html">Login here</a>
+        
+    </form>
+
+    </body>
+</html>

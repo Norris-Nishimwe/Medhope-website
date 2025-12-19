@@ -1,0 +1,322 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Doctor Appointment</title>
+  <style>
+    
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #eaf4ff;
+      color: #1e3a5f;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    
+    .header {
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+  
+    .logo-img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .logo-group {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-text a {
+      text-decoration: none;
+      font-size: 22px;
+      font-weight: bold;
+      color: #1e40af;
+    }
+    .logo-text a:hover {
+      color: #2563eb;
+    }
+
+    .nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #1e3a5f;
+      font-size: 16px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    .nav a:hover {
+      color: #2563eb;
+    }
+
+  
+    .hero {
+      background: linear-gradient(to bottom right, #60a5fa, #2563eb);
+      padding: 70px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .hero-text h1 {
+      font-size: 42px;
+      color: #1e3a8a;
+      margin-bottom: 15px;
+    }
+
+    .hero-text p {
+      color: #334155;
+      margin-bottom: 25px;
+    }
+
+    .btn-primary {
+      background: #2563eb;
+      padding: 12px 28px;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      box-shadow: 0 6px 16px rgba(37,99,235,0.55);
+      transition: 0.3s;
+    }
+    .btn-primary:hover {
+      background: #1e40af;
+      box-shadow: 0 6px 14px rgba(30,64,175,0.45);
+    }
+
+    .hero-img-box {
+      background: white;
+      padding: 50px;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+    .hero-icon {
+      font-size: 85px;
+      color: #2563eb;
+    }
+
+    
+    .features {
+      padding: 60px 0;
+    }
+
+    .section-title h2 {
+      font-size: 30px;
+      color: #1e3a8a;
+      text-align: center;
+    }
+
+    .section-title p {
+      text-align: center;
+      color: #475569;
+      margin-bottom: 40px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+
+    .card-icon {
+      background: #93c5fd;
+      width: 55px;
+      height: 55px;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 28px;
+      margin: auto;
+      margin-bottom: 15px;
+      color: #1e3a8a;
+      box-shadow: 0 4px 10px rgba(30,64,175,0.3);
+    }
+
+    
+    .cta {
+      background: linear-gradient(to right, #1e40af, #2563eb);
+      color: white;
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .cta-title {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .cta-sub {
+      margin-bottom: 20px;
+      color: #dbeafe;
+    }
+
+    .btn-light {
+      background: white;
+      padding: 12px 28px;
+      text-decoration: none;
+      border-radius: 8px;
+      color: #1e3a8a;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn-light:hover {
+      background: #f1f5f9;
+    }
+
+    
+    .footer {
+      background-color: white;
+      color: #1e3a5f;
+      padding: 12px;
+      text-align: center;
+      font-weight: 500;
+      box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  
+  <header class="header">
+    <div class="container header-content">
+
+      
+      <div class="logo-group">
+        <img src="logo.png" alt="MedHope Logo" class="logo-img">
+        <span class="logo-text">
+          <a href="home.html">MedHope</a>
+        </span>
+      </div>
+
+      <nav class="nav">
+        <a href="home.html" onmouseover="highlightLink(this)">Home</a>
+        <a href="about.html" onclick="highlightLink(this)">About</a>
+        <a href="trysignup.html" onclick="highlightLink(this)">Sign Up</a>
+        <a href="trylogin.html" onclick="highlightLink(this)">Login</a>
+      </nav>
+
+    </div>
+  </header>
+
+  
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Your Health, Our Priority</h1>
+        <p>Connect with qualified healthcare professionals and book appointments instantly.</p>
+        <a href="trylogin.html" class="btn-primary">Book an Appointment</a>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-img-box">
+          <span class="hero-icon">👨‍⚕️</span>
+          <h2>
+            “Welcome to MedHope Clinic — we’re glad you’re here.
+            Our team is committed to providing you with safe, compassionate, and reliable care.
+            Relax, you’re in good hands.”
+          </h2>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="features">
+    <div class="container">
+      <div class="section-title">
+        <h2><a href="about.html">Why Choose Us</a></h2>
+        <p>At MedHope, we make healthcare accessible and convenient for everyone.</p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="card">
+          <div class="card-icon">📅</div>
+          <h3>Easy Scheduling</h3>
+          <p>Book appointments with top doctors in just a few clicks.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">⏰</div>
+          <h3>24/7 Availability</h3>
+          <p>Access our platform anytime, anywhere.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">👩‍⚕️</div>
+          <h3>Expert Doctors</h3>
+          <p>Choose from a wide range of qualified specialists.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>Secure & Private</h3>
+          <p>Your health information is protected and confidential.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="cta">
+    <div class="container text-center">
+      <h2 class="cta-title">Ready to Get Started?</h2>
+      <p class="cta-sub">Book your appointment today and experience quality healthcare</p>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    © 2025 MedHope — Connecting You to the Best Doctors
+  </footer>
+
+  <script>
+    function highlightLink(link) {
+      link.style.backgroundColor = "orange";
+    }
+    function greetUser() {
+      console.log("Welcome to MedHope!");
+    }
+  </script>
+</body>
+</html>

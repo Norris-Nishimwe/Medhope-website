@@ -1,0 +1,159 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctor Registration</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #1e90ff, #0066cc);
+      min-height: 100vh;
+      display: flex;        
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* ------- HEADER / NAVBAR ------- */
+    .header {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.25);
+      padding: 14px 25px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      backdrop-filter: blur(6px);
+      display: flex;
+      justify-content: flex-start;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      z-index: 20;
+    }
+
+    .header a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .header a:hover {
+      opacity: 0.8;
+    }
+
+    /* ---------- CONTAINER ---------- */
+    .container {
+      width: 80%;
+      max-width: 1200px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px;
+      border-radius: 20px;
+      backdrop-filter: blur(15px);
+      margin-top: 120px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .signup-box {
+      width: 60%;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      animation: floatUp 0.8s ease-in-out;
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .signup-box h2 {
+      margin-bottom: 20px;
+      color: #0066cc;
+      text-align: center;
+      font-size: 28px;
+    }
+
+    .signup-box input,
+    .signup-box select {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+
+    .signup-box button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(90deg, #0066cc, #1e90ff);
+      border: none;
+      border-radius: 10px;
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    .signup-box button:hover {
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ⭐ HEADER WITH LINK TO ADMIN DASHBOARD ⭐ -->
+  <div class="header">
+      <a href="home_admin.html">⬅ Back to Admin Dashboard</a>
+  </div>
+
+  <div class="container">
+    <div class="signup-box">
+        <h2>Register Doctor</h2>
+
+        <form action="doctor_registration.php" method="POST">
+
+          <label>First Name:</label>
+          <input type="text" name="first_name" required>
+
+          <label>Last Name:</label>
+          <input type="text" name="last_name" required>
+
+          <label>Email:</label>
+          <input type="email" name="email" required>
+
+          <label>Phone Number:</label>
+          <input type="text" name="phone_number" required>
+
+          <label>Date of Birth:</label>
+          <input type="date" name="birth_date" required>
+
+          <label>Gender:</label>
+          <select name="gender" required>
+              <option value="">-- Select --</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+          </select>
+
+          <label>Specialization:</label>
+          <select name="specialization" required>
+              <option value="">-- Select --</option>
+              <option value="Cardiologist">Cardiologist</option>
+          </select>
+
+          <button type="submit">Register Doctor</button>
+        </form>
+
+    </div>
+  </div>
+
+</body>
+</html>

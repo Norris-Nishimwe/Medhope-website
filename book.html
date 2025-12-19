@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+
+<h2>Login</h2>
+
+<form action="book_appointment.php" method="POST">
+    <label>Choose Doctor:</label>
+    <select name="doctor_id" required>
+        <option value="">-- Select Doctor --</option>
+        <?php
+        // Fetch doctors from database
+        $conn = new mysqli("localhost", "root", "", "your_database_name");
+        $result = $conn->query("SELECT Doctor_ID, First_name, Specialization FROM doctors");
+        while ($row = $result->fetch_assoc()) {
+            echo "<option value='{$row['Doctor_ID']}'>{$row['First_name']} - {$row['Specialization']}</option>";
+        }
+        ?>
+    </select><br><br>
+
+    <label>Date:</label>
+    <input type="date" name="appointment_date" required><br><br>
+
+    <label>Reason (optional):</label>
+    <textarea name="reason"></textarea><br><br>
+
+    <button type="submit">Confirm Appointment</button>
+
+</body>
+</html>

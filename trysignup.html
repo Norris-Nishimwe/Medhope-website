@@ -1,0 +1,276 @@
+<!-- <!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medhope Sign Up</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #1e90ff, #0066cc);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+   
+    nav {
+      width: 100%;
+      background: #0066cc;
+      padding: 12px;
+      display: flex;
+      gap: 25px;
+      position: fixed;     
+      top: 0;
+      left: 0;
+      z-index: 10;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    nav a.signup-btn {
+      background: #fff;
+      color: #0066cc;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a.signup-btn:hover {
+      background: #e6f0ff;
+      transform: scale(1.05);
+    }
+
+    
+    .container {
+      width: 80%;
+      max-width: 1200px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px;
+      border-radius: 20px;
+      backdrop-filter: blur(15px);
+      margin-top: 120px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .content {
+      width: 55%;
+      color: #fff;
+    }
+
+    .content h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .content p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .signup-box {
+      width: 35%;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      animation: floatUp 0.8s ease-in-out;
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .signup-box h2 {
+      margin-bottom: 20px;
+      color: #0066cc;
+      text-align: center;
+      font-size: 28px;
+    }
+
+    .signup-box input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+    .gender{
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+
+    .signup-box button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(90deg, #0066cc, #1e90ff);
+      border: none;
+      border-radius: 10px;
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    .signup-box button:hover {
+      opacity: 0.9;
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="trylogin.html" class="signup-btn">Login</a>
+  </nav>
+
+  <div class="container">
+    <div class="content">
+      <h1>Welcome to MedHope</h1>
+      <p>“Join MedHope Today and Take Control of Your Health.”
+        Experience easy bookings, trusted doctors, and personalized care — all in one place.</p>
+    </div>
+
+    <div class="signup-box">
+      <h2>Sign Up</h2>
+      <form action="patients.php" method="POST">
+       <label for="First_name">First Name:</label><br>
+        <input type="text" name="first_name" required><br><br>
+
+        <label for="last_name">Last Name:</label><br>
+        <input type="text" name="last_name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label for="phone_number">Phone Number:</label><br>
+        <input type="text" name="phone_number" required><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="date_of_birth" required><br><br>
+
+        <label for="gender">Gender:</label><br>
+        <select class="gender" name="gender" id="gender" required>
+            <option value="">-- Select --</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <label for="confirm_password">Confirm Password:</label><br>
+        <input type="password" name="confirm_password" required><br><br>
+
+        <button type="submit">Register</button><br><br>
+        Already have an account?<a href="trylogin.html">Login here</a><br>
+        <footer class="footer">
+          <br>
+          © 2025 MedHope — Connecting You to the Best Doctors
+        </footer>
+      </form>
+    <div>
+  </div>
+    
+</body>
+
+</html>
+</html>
+ -->
+
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medhope Sign Up</title>
+
+  <!-- LINK EXTERNAL CSS -->
+  <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="trylogin.html" class="signup-btn">Login</a>
+  </nav>
+
+  <div class="container">
+    <div class="content">
+      <h1>Welcome to MedHope</h1>
+      <p>“Join MedHope Today and Take Control of Your Health.”
+        Experience easy bookings, trusted doctors, and personalized care — all in one place.
+      </p>
+    </div>
+
+    <div class="signup-box">
+      <h2>Sign Up</h2>
+
+      <form action="patients.php" method="POST">
+
+        <label>First Name:</label><br>
+        <input type="text" name="first_name" required><br><br>
+
+        <label>Last Name:</label><br>
+        <input type="text" name="last_name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="text" name="phone_number" required><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="date_of_birth" required><br><br>
+
+        <label>Gender:</label><br>
+        <select class="gender" name="gender" required>
+          <option value="">-- Select --</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <label>Confirm Password:</label><br>
+        <input type="password" name="confirm_password" required><br><br>
+
+        <button type="submit">Register</button><br><br>
+
+        Already have an account? <a href="trylogin.html">Login here</a><br>
+
+        <footer class="footer">
+          <br> © 2025 MedHope — Connecting You to the Best Doctors
+        </footer>
+      </form>
+
+    </div>
+  </div>
+
+</body>
+</html>
